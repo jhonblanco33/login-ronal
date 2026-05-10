@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+    background-color: #000;
+}
+
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    /* Mantenemos el link original con máxima cobertura */
+    background-image: url('https://i.pinimg.com/originals/44/03/15/44031506fc69bd7edd1c83c3ab053849.gif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: brightness(40%);
+}
+
+.login-container {
+    background: rgba(255, 255, 255, 0.05);
+    -webkit-backdrop-filter: blur(15px);
+    backdrop-filter: blur(15px);
+    /* Relleno reducido para hacerlo compacto */
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 340px;
+    z-index: 1;
+}
+
+.login-form h2 {
+    text-align: center;
+    color: #fff;
+    font-size: 1.6rem;
+    margin-bottom: 5px;
+}
+
+.login-form p {
+    text-align: center;
+    color: #ccc;
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 8px 0;
+    font-size: 0.95rem;
+    color: #fff;
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    outline: none;
+    background: transparent;
+    transition: 0.3s;
+}
+
+.input-group label {
+    position: absolute;
+    top: 8px;
+    left: 0;
+    color: #bbb;
+    pointer-events: none;
+    transition: 0.3s;
+    font-size: 0.9rem;
+}
+
+.input-group input:focus~label,
+.input-group input:valid~label {
+    top: -18px;
+    font-size: 0.75rem;
+    color: #30aac2;
+    font-weight: 600;
+}
+
+.input-group input:focus {
+    border-bottom: 2px solid #00d4ff;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    background: #00d4ff;
+    border: none;
+    border-radius: 20px;
+    color: #000;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+.login-btn:hover {
+    background: #fff;
+    transform: translateY(-1px);
+    box-shadow: 0 5px 15px rgba(0, 212, 255, 0.4);
+}
+
+.form-footer {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+.form-footer a {
+    color: #00d4ff;
+    text-decoration: none;
+}
+
+.form-footer p {
+    margin-top: 5px;
+    color: #fff;
+}
